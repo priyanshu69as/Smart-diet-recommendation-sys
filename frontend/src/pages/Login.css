@@ -1,0 +1,167 @@
+/* =========================
+   LOGIN PAGE
+========================= */
+
+.login-container {
+
+    min-height: 100vh;
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    background:
+        linear-gradient(
+            to bottom right,
+            #020617,
+            #0f172a
+        );
+}
+
+/* =========================
+   CARD
+========================= */
+
+.login-card {
+
+    width: 400px;
+
+    background: rgba(15, 23, 42, 0.9);
+
+    padding: 40px;
+
+    border-radius: 20px;
+
+    box-shadow:
+        0 0 30px rgba(0,0,0,0.5);
+
+    backdrop-filter: blur(10px);
+
+    text-align: center;
+}
+
+/* =========================
+   TITLE
+========================= */
+
+.login-title {
+
+    font-size: 36px;
+
+    color: #38bdf8;
+
+    margin-bottom: 10px;
+}
+
+.login-subtitle {
+
+    color: #94a3b8;
+
+    margin-bottom: 35px;
+}
+
+/* =========================
+   INPUTS
+========================= */
+
+.login-input {
+
+    width: 100%;
+
+    padding: 15px;
+
+    margin-bottom: 20px;
+
+    border: none;
+
+    border-radius: 10px;
+
+    background: #1e293b;
+
+    color: white;
+
+    font-size: 15px;
+
+    outline: none;
+
+    transition: 0.3s;
+}
+
+.login-input:focus {
+
+    border: 2px solid #38bdf8;
+
+    box-shadow:
+        0 0 10px #38bdf8;
+}
+
+/* =========================
+   BUTTON
+========================= */
+
+.login-btn {
+
+    width: 100%;
+
+    padding: 15px;
+
+    border: none;
+
+    border-radius: 10px;
+
+    background:
+        linear-gradient(
+            to right,
+            #38bdf8,
+            #0ea5e9
+        );
+
+    color: white;
+
+    font-size: 16px;
+
+    font-weight: bold;
+
+    cursor: pointer;
+
+    transition: 0.3s;
+}
+
+.login-btn:hover {
+
+    transform: scale(1.03);
+
+    box-shadow:
+        0 0 15px #38bdf8;
+}
+
+/* =========================
+   MESSAGE
+========================= */
+
+.login-message {
+
+    margin-top: 20px;
+
+    color: #22c55e;
+}
+
+/* =========================
+   FOOTER
+========================= */
+
+.login-footer {
+
+    margin-top: 25px;
+
+    color: #94a3b8;
+}
+
+.login-footer span {
+
+    color: #38bdf8;
+
+    cursor: pointer;
+}
